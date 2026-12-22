@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — LyricTrip (com.vhitox.lyrictrip)</title>
+  <style>
+    :root {
+      --bg: #07122e;
+      --surface: #0d1d45;
+      --surface-soft: #13285c;
+      --border: rgba(130, 200, 255, 0.22);
+      --text: #eef4ff;
+      --muted: #b6c8eb;
+      --accent: #56ccf2;
+      --accent-warm: #ffd166;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: linear-gradient(155deg, #011547 0%, #07122e 55%, #0b2c7a 100%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem 4rem;
+    }
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    header {
+      background: rgba(13, 29, 69, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .app-tag {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background: rgba(86, 204, 242, 0.12);
+      border: 1px solid rgba(86, 204, 242, 0.35);
+      border-radius: 999px;
+      padding: 0.25rem 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+    h1 {
+      margin: 0 0 0.4rem;
+      font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+      line-height: 1.2;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 1.25rem;
+    }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .lang-nav a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .lang-nav a:hover {
+      background: rgba(86, 204, 242, 0.18);
+      border-color: var(--accent);
+    }
+    section.card {
+      background: rgba(13, 29, 69, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.28);
+    }
+    h2 {
+      margin-top: 0;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+      font-size: 1.5rem;
+      color: #ffffff;
+    }
+    h3 {
+      margin: 1.4rem 0 0.45rem;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--muted);
+    }
+    ul {
+      padding-left: 1.25rem;
+      margin: 0.4rem 0 0.8rem;
+    }
+    li { margin-bottom: 0.4rem; }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--accent-warm);
+      padding: 0.12rem 0.4rem;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    a { color: var(--accent); }
+    .notice {
+      background: rgba(255, 209, 102, 0.1);
+      border-left: 4px solid var(--accent-warm);
+      padding: 0.85rem 1rem;
+      border-radius: 0 10px 10px 0;
+      margin: 1rem 0;
+      color: #f7e9c6;
+      font-size: 0.95rem;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 1.5rem;
+    }
+    @media (max-width: 600px) {
+      header, section.card { padding: 1.35rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="app-tag">LyricTrip • com.vhitox.lyrictrip</span>
+      <h1>Privacy Policy / Política de Privacidad</h1>
+      <p class="meta">Last updated / Última actualización: December 22, 2026</p>
+      <nav class="lang-nav" aria-label="Language navigation">
+        <a href="#en">English Version</a>
+        <a href="#es">Versión en Español</a>
+      </nav>
+    </header>
+
+    <!-- ENGLISH SECTION -->
+    <section id="en" class="card" lang="en">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        This Privacy Policy explains how <strong>LyricTrip</strong> (package ID:
+        <code>com.vhitox.lyrictrip</code>) handles information when you use the Android application.
+        LyricTrip is an offline-first local music player with synchronized karaoke lyrics and on-device
+        lyrics translation. We do not require user accounts, logins, or personal profiles.
+      </p>
+
+      <h3>1. Local Audio Scanning &amp; Storage Permissions</h3>
+      <p>
+        To discover and play music files stored on your device, LyricTrip requests permission to read
+        audio files (<code>READ_MEDIA_AUDIO</code> on Android 13+ or <code>READ_EXTERNAL_STORAGE</code>
+        on Android 12 and earlier).
+      </p>
+      <ul>
+        <li>Your audio files, playlists, embedded cover art, and local library database remain strictly on your device.</li>
+        <li>LyricTrip never uploads your audio files or listening history to our servers (we do not operate backend servers for user data).</li>
+        <li>Media playback runs via a local foreground service (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>) and optional notification controls (<code>POST_NOTIFICATIONS</code>).</li>
+      </ul>
+
+      <h3>2. Optional Network Requests (Lyrics, Album Covers &amp; Translation Models)</h3>
+      <p>
+        Core playback works completely offline. When you choose to fetch missing lyrics, download missing
+        album artwork, or download offline translation packs, LyricTrip connects directly to third-party services:
+      </p>
+      <ul>
+        <li>
+          <strong>LRCLIB (<code>lrclib.net</code>):</strong> When searching for or synchronizing lyrics,
+          LyricTrip sends only song metadata (track title, artist name, album name, and duration) to
+          <code>https://lrclib.net/</code> to retrieve public lyrics.
+        </li>
+        <li>
+          <strong>iTunes Search API (<code>itunes.apple.com</code>):</strong> When fetching missing album
+          cover art, LyricTrip sends search terms (track/artist/album name) to
+          <code>https://itunes.apple.com/</code>.
+        </li>
+        <li>
+          <strong>Google ML Kit On-Device Translation &amp; Language ID:</strong> Lyric translation runs
+          100% locally on your device across 14 supported languages. Your lyrics text is not sent to a
+          translation server. Network access is used only if you download an offline language model
+          from Google ML Kit.
+        </li>
+      </ul>
+      <p>
+        These third-party endpoints may receive standard network request metadata (such as your IP address)
+        necessary to deliver the requested response, subject to their respective privacy policies.
+      </p>
+
+      <h3>3. Advertising (Google AdMob) &amp; Consent Management (UMP)</h3>
+      <p>
+        The free version of LyricTrip displays banner advertisements via <strong>Google AdMob</strong>
+        and uses the <strong>Google User Messaging Platform (UMP)</strong> SDK to manage privacy consent
+        (including GDPR in the EEA/UK and applicable US/CCPA privacy options).
+      </p>
+      <ul>
+        <li>
+          <strong>Advertising ID (<code>AD_ID</code>):</strong> Depending on your consent choices and
+          device settings, Google AdMob may access your device's Android Advertising ID, approximate
+          location (derived from IP), device/app information, and ad interaction data for ad delivery,
+          frequency capping, fraud prevention, and measurement.
+        </li>
+        <li>
+          <strong>Managing Consent:</strong> Where required by law, LyricTrip presents a consent form
+          before requesting ads, and you can update or withdraw your consent anytime from the privacy
+          options inside the app or by resetting/deleting your Advertising ID in Android Settings.
+        </li>
+        <li>
+          Learn more about how Google handles data in ads:
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/technologies/ads
+          </a>.
+        </li>
+      </ul>
+
+      <h3>4. Children's Privacy</h3>
+      <p>
+        LyricTrip is not directed at children under the age of 13 (or the applicable age of digital
+        consent in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h3>5. Data Retention &amp; Deletion</h3>
+      <p>
+        Cached lyrics, downloaded cover images, playlists, and settings are stored locally on your
+        device. You can clear app data or uninstall LyricTrip at any time to remove all locally stored
+        app data and downloaded ML Kit language models.
+      </p>
+
+      <h3>6. Contact</h3>
+      <div class="notice">
+        If you have questions about this Privacy Policy, please contact the developer at:
+        <a href="mailto:v21seven.apps@gmail.com"><strong>v21seven.apps@gmail.com</strong></a>
+      </div>
+    </section>
+
+    <!-- SPANISH SECTION -->
+    <section id="es" class="card" lang="es">
+      <h2>Política de Privacidad (Español)</h2>
+      <p>
+        Esta Política de Privacidad describe cómo <strong>LyricTrip</strong> (identificador de paquete:
+        <code>com.vhitox.lyrictrip</code>) trata la información cuando utilizas la aplicación para Android.
+        LyricTrip es un reproductor de música local sin conexión con letras sincronizadas tipo karaoke y
+        traducción en el dispositivo. No requerimos cuentas de usuario, inicios de sesión ni perfiles personales.
+      </p>
+
+      <h3>1. Escaneo de audio local y permisos de almacenamiento</h3>
+      <p>
+        Para detectar y reproducir los archivos de música almacenados en tu teléfono, LyricTrip solicita
+        permiso de lectura de audio (<code>READ_MEDIA_AUDIO</code> en Android 13 o superior, o
+        <code>READ_EXTERNAL_STORAGE</code> en Android 12 e inferiores).
+      </p>
+      <ul>
+        <li>Tus archivos de audio, listas de reproducción, carátulas incrustadas y base de datos local permanecen exclusivamente en tu dispositivo.</li>
+        <li>LyricTrip nunca sube tus archivos de audio ni tu historial de reproducción a servidores propios (no operamos servidores propios para datos de usuarios).</li>
+        <li>La reproducción en segundo plano utiliza un servicio multimedia en primer plano (<code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>) y controles de notificación opcionales (<code>POST_NOTIFICATIONS</code>).</li>
+      </ul>
+
+      <h3>2. Solicitudes de red opcionales (letras, carátulas y modelos de traducción)</h3>
+      <p>
+        La reproducción principal funciona totalmente sin conexión. Solo cuando decides buscar letras,
+        descargar carátulas faltantes o descargar paquetes de idiomas sin conexión, LyricTrip se conecta
+        directamente a servicios de terceros:
+      </p>
+      <ul>
+        <li>
+          <strong>LRCLIB (<code>lrclib.net</code>):</strong> Al buscar o sincronizar letras, LyricTrip
+          envía únicamente metadatos de la canción (título, artista, álbum y duración) a
+          <code>https://lrclib.net/</code> para obtener letras públicas.
+        </li>
+        <li>
+          <strong>iTunes Search API (<code>itunes.apple.com</code>):</strong> Al descargar carátulas de
+          álbumes faltantes, LyricTrip envía términos de búsqueda (título/artista/álbum) a
+          <code>https://itunes.apple.com/</code>.
+        </li>
+        <li>
+          <strong>Google ML Kit (traducción e identificación de idioma en el dispositivo):</strong> La
+          traducción de letras se ejecuta 100 % en local en tu dispositivo entre 14 idiomas compatibles.
+          El texto de las letras no se envía a servidores de traducción. La red solo se usa si descargas
+          un modelo de idioma sin conexión desde Google ML Kit.
+        </li>
+      </ul>
+      <p>
+        Estos servicios de terceros pueden recibir metadatos técnicos estándar de la solicitud de red
+        (como tu dirección IP) necesarios para entregar la respuesta, sujetos a sus propias políticas de privacidad.
+      </p>
+
+      <h3>3. Publicidad (Google AdMob) y gestión del consentimiento (UMP)</h3>
+      <p>
+        La versión gratuita de LyricTrip muestra anuncios en formato banner mediante <strong>Google AdMob</strong>
+        y utiliza el SDK <strong>Google User Messaging Platform (UMP)</strong> para gestionar el consentimiento
+        de privacidad (incluido el RGPD en el EEE/Reino Unido y opciones aplicables de EE. UU./CCPA).
+      </p>
+      <ul>
+        <li>
+          <strong>ID de publicidad (<code>AD_ID</code>):</strong> Según tus elecciones de consentimiento
+          y la configuración del dispositivo, Google AdMob puede acceder al identificador de publicidad de
+          Android, ubicación aproximada (derivada de la IP), información del dispositivo/app e interacciones
+          con anuncios para mostrar publicidad, limitar frecuencia, prevenir fraude y realizar mediciones.
+        </li>
+        <li>
+          <strong>Gestión del consentimiento:</strong> Cuando la ley lo exige, LyricTrip muestra un formulario
+          de consentimiento antes de solicitar anuncios, y puedes modificar o revocar tu consentimiento desde
+          las opciones de privacidad en la app o restableciendo/eliminando tu ID de publicidad en los Ajustes de Android.
+        </li>
+        <li>
+          Más información sobre cómo Google gestiona los datos publicitarios:
+          <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">
+            https://policies.google.com/technologies/ads
+          </a>.
+        </li>
+      </ul>
+
+      <h3>4. Privacidad de menores</h3>
+      <p>
+        LyricTrip no está dirigida a menores de 13 años (ni por debajo de la edad mínima de consentimiento
+        digital aplicable en tu jurisdicción) y no recopilamos intencionadamente información personal de menores.
+      </p>
+
+      <h3>5. Conservación y eliminación de datos</h3>
+      <p>
+        Las letras en caché, las carátulas descargadas, las listas de reproducción y los ajustes se guardan
+        localmente en tu dispositivo. Puedes borrar los datos de la aplicación o desinstalar LyricTrip en
+        cualquier momento para eliminar todos los datos locales y modelos de idioma descargados.
+      </p>
+
+      <h3>6. Contacto</h3>
+      <div class="notice">
+        Si tienes dudas sobre esta Política de Privacidad, puedes contactar al desarrollador en:
+        <a href="mailto:v21seven.apps@gmail.com"><strong>v21seven.apps@gmail.com</strong></a>
+      </div>
+    </section>
+
+    <footer>
+      LyricTrip (<code>com.vhitox.lyrictrip</code>) — Offline Music &amp; Karaoke Lyrics
+    </footer>
+  </div>
+</body>
+</html>
